@@ -18,7 +18,7 @@ Se pretende diseñar un sistema que gestione tanto los datos de los clientes y q
 
 ###3.Primera versión del diagrama de caso de uso del sistema a desarrollar:
 
-![](https://github.com/GlobalCompuMegaNett/Almacenator/blob/master/Informaci%C3%B3n%20del%20proyecto/Diagramas%20de%20CDU/Captura.JPG)
+![](https://drive.google.com/drive/folders/0B2v9KxHyLU1iZXJvS2N0RXU4SHM)
 
 **Las prioridades para los casos de uso serán los siguiente (De mayor prioridad 1 a menor prioridad 7):**
   1. CDU1 - Login
