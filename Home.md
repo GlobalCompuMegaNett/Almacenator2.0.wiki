@@ -41,3 +41,7 @@ Se pretende diseñar un sistema que gestione tanto los datos de los clientes y q
 * Iteración 6: Modificar Cliente (CDU5)
 * Iteración 7: Borrar Cliente (CDU3)
 * Iteración 8: Documentación, integración y despligue
+
+###5. Documentación relevante del proyecto
+
+Enlace a toda la documentación de Almacenator2.0: https://drive.google.com/open?id=0B2v9KxHyLU1iNzEzUDkzeTZuWkk
