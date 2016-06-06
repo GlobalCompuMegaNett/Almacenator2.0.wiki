@@ -2,4 +2,4 @@ Filosofia de calidad para Almacenator: https://drive.google.com/open?id=0B0uGMH7
 
 Modelo de calidad: https://drive.google.com/open?id=19H8dQhPG-Zfqi_gVj1XpNS63S9UCOjF-6LVHk5XjfHE
 
-Plan de gestión de configuración: https://drive.google.com/open?id=1a56kEuZ_Kt4Ll8TJQxo4FfQZuznkVk7hbvDLnDCTTa8
+Plan de gestión de configuración: https://drive.google.com/open?id=1kbUyJD5_ZCXn_403hOqfBKnqB_D30CbKbRpCUIAoCo8
